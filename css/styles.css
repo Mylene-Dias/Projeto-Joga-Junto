@@ -1,0 +1,114 @@
+:root{
+  --area-olive:#485c11;
+  --area-olive-100:#8e9c78;
+  --text:#0b0b0b;
+  --muted:#6b7280;
+}
+
+/* base */
+body{ color:var(--text); }
+.kicker{ letter-spacing:.08em; text-transform:uppercase; font-size:.8rem; color:var(--muted); }
+.max-w-60ch{ max-width:60ch; }
+
+/* navbar */
+.navbar-brand img.brand-lg{ height:30px; width:auto; object-fit:contain; }
+.btn-area{
+  background:var(--area-olive);
+  color:#fff;
+  border-radius:999px;
+  padding:.65rem 1.1rem;
+  border:0;
+}
+.btn-area:hover{ filter: brightness(.95); color:#fff; }
+.btn-outline-area{
+  color:var(--area-olive);
+  border-color:var(--area-olive);
+  border-radius:999px;
+}
+.btn-outline-area:hover{
+  background:var(--area-olive);
+  color:#fff;
+}
+
+/* hero */
+.hero-wrap{
+  background:var(--area-olive-100);
+  height:360px;
+  position:relative;
+  overflow:hidden;
+}
+.hero-img{
+  position:absolute; inset:0;
+  width:100%; height:100%;
+  object-fit:cover;
+}
+
+/* utilidades de imagem */
+.object-cover{ width:100%; height:100%; object-fit:cover; }
+.ratio-box{ width:100%; height:420px; object-fit:cover; }
+
+/* cartões suaves */
+.card.card-soft{ border:1px solid rgba(0,0,0,.08); border-radius:1rem; }
+.v-dots li{ margin:.4rem 0; }
+
+/* lista com “check visual” simples */
+.v-checks li{
+  margin:.4rem 0; padding-left:1.4rem; position:relative;
+}
+.v-checks li::before{
+  content:"✓"; position:absolute; left:0; top:0; color:var(--area-olive);
+}
+
+/* citação grande */
+.big-quote{
+  font-size:1.125rem; line-height:1.5;
+  color:#111; margin:0 0 .5rem 0;
+}
+
+/* números de passos */
+.step-num{
+  font-size:2.75rem; font-weight:600; color:#a3a3a3; line-height:1;
+}
+
+/* responsivo */
+@media (min-width:992px){
+  .hero-wrap{ height:551px; }
+  .ratio-box{ height:520px; }
+}
+
+/* surgir suavemente ao rolar a página */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  filter: blur(6px);
+  transition: all 0.6s ease-out;
+}
+
+.reveal.in {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0);
+}
+
+/* respeita quem prefere reduzir movimento */
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    transition: none;
+    transform: none;
+    filter: none;
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  filter: blur(6px);
+  transition: all 0.6s ease-out;
+}
+
+.reveal.in {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0);
+}
+
