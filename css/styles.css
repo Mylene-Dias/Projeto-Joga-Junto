@@ -11,7 +11,7 @@ body{ color:var(--text); }
 .max-w-60ch{ max-width:60ch; }
 
 /* navbar */
-.navbar-brand img.brand-lg{ height:30px; width:auto; object-fit:contain; }
+.navbar-brand img.brand-lg{ height:150px; width:auto; object-fit:contain; margin-top: -30px;}
 .btn-area{
   background:var(--area-olive);
   color:#fff;
@@ -67,8 +67,26 @@ body{ color:var(--text); }
 
 /* números de passos */
 .step-num{
-  font-size:2.75rem; font-weight:600; color:#a3a3a3; line-height:1;
+  font-size:7.75rem; font-weight:600; color:#a3a3a3; line-height:1;
+
+  
 }
+
+
+.max-w-60ch {
+  max-width: 150ch;
+  
+  
+}
+
+
+.row.text-center {
+  margin-top: 50px;  /* aumenta o espaço acima */
+  padding-bottom: 50px;
+  --bs-gutter-x: 1.5rem; /* espaçamento horizontal menor */
+  
+}
+
 
 /* responsivo */
 @media (min-width:992px){
@@ -111,4 +129,3 @@ body{ color:var(--text); }
   transform: translateY(0);
   filter: blur(0);
 }
-
